@@ -1,9 +1,67 @@
+/* General body styling */
 body {
+    /*background-image: url(https://disneyparksblog.com/app/uploads/2024/08/Moana-2-Wallpaper.jpg);*/
+    background-image: url(https://wallpapercave.com/wp/wp5852781.jpg);
+    background-size:auto;
+    background-repeat: no-repeat;
+    background-position: center;
     background-color: #6ec9da;
     font-family: times new roman, serif;
 }
 
+/* Heading styling */
 h1 {
     text-align: center;
-    background-color: #e0b896;
+    background-color: #56adf5;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+/* Subheading styling */
+h2 {
+    text-align: center;
+    background-color: #8bd4c5;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Lyrics styling */
+.lyrics {
+    font-size: 18px;
+    text-align: right;
+    background-color: #92ddf0;
+    width: 40%;
+    margin-left: auto;
+    margin-right: 40px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(21, 24, 207, 0.25);
+}
+
+/* Chorus styling */
+#chorus {
+    font-size: 18px;
+    text-align: right;
+    background-color: #5bac90;
+    width: 40%;
+    margin-left: auto;
+    margin-right: 40px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(21, 4, 207, 0.25); 
+}
+
+/* YouTube link styling */
+section a {
+    background-color: #ffe8a3;
+    color: #153db5;
+    font-size: 20px;
+    font-family: times new roman, serif;
+}
+
+section a:hover {
+    color: #E85D75;
 }
